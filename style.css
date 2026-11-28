@@ -120,6 +120,229 @@ h1 span {
   color: var(--muted);
 }
 
+.example {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.example-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.example h2 {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tag {
+  padding: 2px 10px;
+  border: 1px dashed var(--amber);
+  border-radius: 999px;
+  background: #fff8e6;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #7a5200;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Réplica ilustrativa de uma conversa no estilo do WhatsApp */
+.wa {
+  --wa-head: #008069;
+  --wa-wall: #efeae2;
+  --wa-out: #d9fdd3;
+  --wa-text: #111b21;
+  --wa-meta: #54656f;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--wa-wall);
+  box-shadow: 0 6px 18px rgba(23, 51, 42, 0.1);
+}
+
+.wa-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--wa-head);
+  color: #ffffff;
+}
+
+.wa-avatar {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.wa-name {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.wa-sub {
+  font-size: 0.75rem;
+  line-height: 1.2;
+  color: #d4efe8;
+}
+
+.wa-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 12px 18px;
+  background-image: radial-gradient(
+    rgba(11, 20, 26, 0.045) 1.2px,
+    transparent 1.4px
+  );
+  background-size: 18px 18px;
+  color: var(--wa-text);
+  font-size: 0.925rem;
+  line-height: 1.4;
+}
+
+.wa-day {
+  align-self: center;
+  margin-bottom: 4px;
+  padding: 3px 12px;
+  border-radius: 8px;
+  background: #ffffffd9;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--wa-meta);
+  box-shadow: 0 1px 1px rgba(11, 20, 26, 0.08);
+}
+
+.wa-msg {
+  position: relative;
+  max-width: 86%;
+  padding: 6px 9px 4px;
+  border-radius: 10px;
+  box-shadow: 0 1px 1px rgba(11, 20, 26, 0.13);
+}
+
+.wa-msg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 9px;
+  height: 12px;
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+.wa-msg p + p {
+  margin-top: 8px;
+}
+
+.wa-out {
+  align-self: flex-end;
+  border-top-right-radius: 0;
+  background: var(--wa-out);
+}
+
+.wa-out::before {
+  right: -8px;
+  background: var(--wa-out);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.wa-in {
+  align-self: flex-start;
+  max-width: 92%;
+  border-top-left-radius: 0;
+  background: #ffffff;
+}
+
+.wa-in::before {
+  left: -8px;
+  background: #ffffff;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.wa-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 2px;
+  font-size: 0.68rem;
+  color: var(--wa-meta);
+}
+
+.wa-ticks {
+  color: #53bdeb;
+}
+
+.wa-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #f0f2f5;
+}
+
+.wa-field {
+  flex: 1;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.875rem;
+  color: #667781;
+}
+
+.wa-mic {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #00a884;
+}
+
+.example-note {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wa-msg {
+    animation: pop 0.5s ease-out both;
+  }
+  .wa-in {
+    animation-delay: 0.45s;
+  }
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.98);
+    }
+  }
+}
+
 .contact {
   margin-top: 36px;
   padding-top: 24px;
@@ -201,5 +424,20 @@ h1 span {
 @media (max-width: 480px) {
   .page {
     padding: 28px 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .page {
+    padding: 28px 14px;
+  }
+
+  .wa-body {
+    padding-inline: 8px;
+    font-size: 0.9rem;
+  }
+
+  .wa-in {
+    max-width: 97%;
   }
 }
