@@ -48,60 +48,59 @@
           <span class="tag">valores ilustrativos</span>
         </div>
 
-        <div class="chat" role="group" aria-label="Exemplo de conversa no WhatsApp">
-          <div class="msg msg-user">
-            <p class="who">Você</p>
-            <p>Almocei 150 g de frango grelhado, 100 g de arroz e 100 g de feijão.</p>
-          </div>
-
-          <div class="msg msg-bot">
+        <div class="wa" role="group" aria-label="Exemplo de conversa no estilo do WhatsApp">
+          <div class="wa-head">
             <img
-              class="avatar"
+              class="wa-avatar"
               src="assets/favicon-32.png"
-              width="32"
-              height="32"
+              width="36"
+              height="36"
               alt=""
             />
-            <div class="bubble">
-              <p class="who">Garfim</p>
-              <p class="confirm">Almoço registrado! 🍴</p>
-
-              <div class="block">
-                <h3>Esta refeição</h3>
-                <p class="kcal">~450 kcal</p>
-                <div class="split" aria-hidden="true">
-                  <span class="seg-protein" style="--kcal: 212"></span>
-                  <span class="seg-carbs" style="--kcal: 184"></span>
-                  <span class="seg-fat" style="--kcal: 54"></span>
-                </div>
-                <ul class="macro-list">
-                  <li class="m-protein">53 g de proteínas</li>
-                  <li class="m-carbs">46 g de carboidratos</li>
-                  <li class="m-fat">6 g de gorduras</li>
-                </ul>
-              </div>
-
-              <div class="block block-day">
-                <h3>Total de hoje</h3>
-                <p class="kcal">~1.050 kcal</p>
-                <div class="split" aria-hidden="true">
-                  <span class="seg-protein" style="--kcal: 304"></span>
-                  <span class="seg-carbs" style="--kcal: 512"></span>
-                  <span class="seg-fat" style="--kcal: 234"></span>
-                </div>
-                <ul class="macro-list">
-                  <li class="m-protein">76 g de proteínas</li>
-                  <li class="m-carbs">128 g de carboidratos</li>
-                  <li class="m-fat">26 g de gorduras</li>
-                </ul>
-              </div>
+            <div>
+              <p class="wa-name">Garfim Fit</p>
+              <p class="wa-sub">assistente alimentar</p>
             </div>
+          </div>
+
+          <div class="wa-body">
+            <p class="wa-day">Hoje</p>
+
+            <div class="wa-msg wa-out">
+              <span class="sr-only">Você:</span>
+              <p>Almocei 150 g de frango grelhado, 100 g de arroz e 100 g de feijão.</p>
+              <span class="wa-meta">
+                12:41
+                <svg class="wa-ticks" viewBox="0 0 16 11" width="16" height="11" aria-label="lida" role="img">
+                  <path d="M1 5.8 4.3 9 10.5 1.5M6 8.6l.5.4L12.7 1.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+
+            <div class="wa-msg wa-in">
+              <span class="sr-only">Garfim:</span>
+              <p>Almoço registrado! 🍴</p>
+              <p>
+                <strong>Esta refeição <span class="nw">· ~450 kcal</span></strong><br />
+                <span class="nw">53 g de proteínas</span> · <span class="nw">46 g de carboidratos</span> · <span class="nw">6 g de gorduras</span>
+              </p>
+              <p>
+                <strong>Total de hoje <span class="nw">· ~1.050 kcal</span></strong><br />
+                <span class="nw">76 g de proteínas</span> · <span class="nw">128 g de carboidratos</span> · <span class="nw">26 g de gorduras</span>
+              </p>
+              <span class="wa-meta">12:41</span>
+            </div>
+          </div>
+
+          <div class="wa-input" aria-hidden="true">
+            <span class="wa-field">Mensagem</span>
+            <span class="wa-mic"></span>
           </div>
         </div>
 
         <p class="example-note">
-          Valores ilustrativos, só para mostrar como a resposta vai ficar. As
-          barras mostram a divisão das calorias entre os macros.
+          Valores ilustrativos. O visual é inspirado no WhatsApp, onde a
+          conversa de verdade vai acontecer.
         </p>
       </section>
 
