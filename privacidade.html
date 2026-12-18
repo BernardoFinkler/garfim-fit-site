@@ -6,7 +6,7 @@
     <title>Política de privacidade · Garfim Fit</title>
     <meta
       name="description"
-      content="Como o Garfim Fit trata dados durante o teste do assistente no WhatsApp e como entrar em contato sobre privacidade."
+      content="Quais dados o diário alimentar Garfim Fit trata no WhatsApp e como exercer seus direitos."
     />
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
@@ -18,62 +18,103 @@
       <header>
         <a href="./">← Voltar ao Garfim Fit</a>
         <h1>Política de privacidade</h1>
-        <p>Atualizada em <time datetime="2026-11-27">27 de novembro de 2026</time></p>
+        <p>Versão <time datetime="2026-12-18">2026-12-18</time></p>
       </header>
 
       <section>
         <h2>Sobre o Garfim Fit</h2>
         <p>
-          O Garfim Fit é um assistente alimentar em desenvolvimento. Esta política
-          cobre o site e o teste técnico atual, no qual o bot responde à mensagem
-          “oi” de um número autorizado no WhatsApp. Bernardo Finkler é o
-          responsável pelo projeto e pelo tratamento de dados do Garfim Fit.
-        </p>
-        <p>
-          Envie apenas a saudação de teste. Esta política será atualizada antes de
-          o Garfim Fit oferecer o registro de refeições, peso ou bioimpedância.
+          Esta política cobre o site e o piloto do diário alimentar Garfim Fit
+          pelo WhatsApp. Bernardo Finkler é o responsável pelo projeto e pelo
+          tratamento de dados do Garfim Fit. Para falar sobre privacidade,
+          escreva para <a href="mailto:finkler.be@gmail.com">finkler.be@gmail.com</a>.
         </p>
       </section>
 
       <section>
-        <h2>Dados usados no teste</h2>
+        <h2>Conta, mensagens e diário</h2>
         <p>
-          A integração recebe do WhatsApp o número do remetente, o texto da
-          mensagem e informações técnicas, como os identificadores da mensagem e
-          do número comercial. O Garfim Fit usa esses dados para conferir se o
-          remetente é o número de teste autorizado, reconhecer a saudação,
-          enviar a resposta e evitar duplicatas.
+          O Garfim usa seu número de WhatsApp para identificar sua conta e
+          responder na mesma conversa. No cadastro, registra o nome pelo qual
+          você prefere ser chamado, a data e as versões dos documentos aceitos.
+          Também mantém o estado do cadastro e de acesso da conta.
         </p>
         <p>
-          O número autorizado fica na configuração do teste enquanto estiver
-          habilitado. O bot processa o texto em memória e mantém os identificadores
-          usados para evitar respostas duplicadas até a aplicação ser reiniciada.
-          O histórico visível no WhatsApp segue as configurações e as regras do
-          serviço de mensagens.
+          O Garfim processa o texto que você envia e guarda refeições, porções,
+          estimativas nutricionais, rascunhos e alterações necessárias ao
+          funcionamento do diário. Dados técnicos, como identificadores e
+          horários das mensagens, ajudam a processar as interações, acompanhar
+          a entrega das respostas e evitar duplicatas.
+        </p>
+        <p>
+          Quando o cadastro obrigatório estiver habilitado, o diário exige o
+          aceite explícito dos documentos vigentes. Se uma refeição for enviada
+          antes desse aceite, envie-a novamente após concluir o cadastro para
+          registrá-la.
+        </p>
+      </section>
+
+      <section>
+        <h2>Dados opcionais</h2>
+        <p>
+          Você pode escolher uma preferência de acompanhamento. Quando os
+          recursos opcionais estiverem disponíveis, o perfil nutricional para
+          adultos pode guardar idade, altura, peso, nível de atividade e objetivo
+          informados. O histórico de pesagens pode guardar peso e data da
+          medição. Perfil e pesagens exigem autorizações específicas para seus
+          respectivos registros.
         </p>
       </section>
 
       <section>
         <h2>Serviços usados pelo Garfim Fit</h2>
         <p>
-          A plataforma WhatsApp Business da Meta transporta as mensagens e suas
-          atualizações. Durante o teste, um túnel da Cloudflare encaminha as
-          notificações da Meta ao servidor do Garfim Fit. O site é hospedado no
-          GitHub Pages, que registra endereços IP de visitantes para segurança.
+          O WhatsApp Business, da Meta, transporta as mensagens e os estados
+          de entrega. No piloto, o ngrok encaminha as notificações do WhatsApp
+          à API do Garfim. O histórico visível no WhatsApp segue as regras e
+          configurações desse serviço.
+        </p>
+        <p>
+          Quando a interpretação pela OpenAI é usada, sua API recebe o texto
+          enviado e, se necessário, detalhes de alimentos pendentes para
+          entender a mensagem. O Garfim calcula os valores com o catálogo
+          nutricional. Para identificar um produto ainda ausente do catálogo,
+          o Garfim pode consultar seu código de barras no Open Food Facts.
+        </p>
+        <p>
+          O site usa o GitHub Pages, que registra o endereço IP de visitantes
+          para fins de segurança. A infraestrutura de serviços externos pode
+          envolver tratamento de dados fora do Brasil. Você pode pedir
+          informações sobre compartilhamento e transferências pelo contato de
+          privacidade.
+        </p>
+      </section>
+
+      <section>
+        <h2>Guarda e exclusão de dados</h2>
+        <p>
+          O histórico do piloto fica armazenado para consulta e correção. O prazo
+          de guarda está em definição. A exclusão de uma refeição pelo WhatsApp
+          retira o registro do diário e pode ser desfeita quando o recurso estiver
+          disponível. Para solicitar a eliminação dos dados armazenados pelo
+          Garfim, use o contato abaixo. O pedido será avaliado considerando as
+          hipóteses de conservação aplicáveis.
         </p>
       </section>
 
       <section id="exclusao-de-dados">
         <h2>Seus direitos e contato</h2>
         <p>
-          Para confirmar se o Garfim Fit trata seus dados ou solicitar acesso,
-          correção ou exclusão, conforme aplicável, escreva para
+          Para pedir confirmação de tratamento, acesso, correção, eliminação,
+          informações sobre compartilhamento ou revogar uma autorização, conforme
+          aplicável, escreva para
           <a href="mailto:finkler.be@gmail.com">finkler.be@gmail.com</a>.
-          Informe o número usado no teste para ajudar a identificar os dados.
+          Informe o número usado no Garfim para ajudar a identificar seus dados.
         </p>
         <p>
-          <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados-1/direito-dos-titulares">Conheça os direitos dos titulares de dados na LGPD</a>.
+          <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares">Conheça os direitos dos titulares de dados na LGPD</a>.
         </p>
+        <p><a href="termos.html">Termos de uso do Garfim Fit</a>.</p>
       </section>
     </main>
   </body>
